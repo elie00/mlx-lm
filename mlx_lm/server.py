@@ -625,7 +625,6 @@ class ResponseGenerator:
                         [rest],
                         args.max_tokens,
                         caches=[cache],
-                        caches=[cache],
                         samplers=[_make_sampler(args, tokenizer)],
                         logits_processors=[_make_logits_processors(args) + (args.extra_logits_processors or [])],
                     )
